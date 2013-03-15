@@ -7,7 +7,9 @@ To install into an existing GWT project,
 `
 <dependency>
 <groupId>fr.vekia.tools</groupId>
+
 <artifactId>VkLibs-Graph</artifactId>
+
 <version>1.2.0</version>
 </dependency>
 `
