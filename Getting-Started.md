@@ -7,9 +7,13 @@ To install into an existing GWT project,
 
 `
     <dependency>
+
 	<groupId>fr.vekia.tools</groupId>
+
 	<artifactId>VkLibs-Graph</artifactId>
+
 	<version>1.2.0</version>
+
     </dependency>
 `
 to your pom.xml if you're using Maven build.
@@ -18,6 +22,7 @@ to your pom.xml if you're using Maven build.
 `
 <inherits name='fr.vekia.VkGraph.VkGraph' />
 `
+
 to your .gwt.xml file.
 
 ## If you're not using Maven
