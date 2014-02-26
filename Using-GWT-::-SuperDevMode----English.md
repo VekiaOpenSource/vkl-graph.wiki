@@ -1,11 +1,11 @@
-Using the SuperDevMode is quite different because of a particularity that the SuperDevMode Can't support the <script> tag in the *gwt.xml files, you must import the specific module add these lines into the HTML host file:
+Using the SuperDevMode is quite different because of a particularity that the SuperDevMode Can't support the `<script>` tag in the *gwt.xml files, you must import the specific module add these lines into the HTML host file:
 
-In you gwt.xml Module file:
+## In you gwt.xml Module file
 `
 <inherits name='fr.vekia.VkGraph.VkGraphNoScript' />
 `
 
-In you HTML file:
+## In you HTML file
 `
 <script src="showcase/jqplot/plugins/jqplot.dateAxisRenderer.min.js"></script>
 <script src="showcase/jqplot/plugins/jqplot.logAxisRenderer.min.js"></script>
