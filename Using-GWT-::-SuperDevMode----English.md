@@ -1,12 +1,12 @@
 Using the SuperDevMode is quite different because of a particularity that the SuperDevMode Can't support the `<script>` tag in the *gwt.xml files, you must import the specific module add these lines into the HTML host file:
 
 ## In you gwt.xml Module file
-`
+```xml
 <inherits name='fr.vekia.VkGraph.VkGraphNoScript' />
-`
+```
 
 ## In you HTML file
-`
+```html
 <script src="showcase/jqplot/plugins/jqplot.dateAxisRenderer.min.js"></script>
 <script src="showcase/jqplot/plugins/jqplot.logAxisRenderer.min.js"></script>
 <script src="showcase/jqplot/plugins/jqplot.canvasAxisLabelRenderer.min.js"></script>
@@ -32,6 +32,6 @@ Using the SuperDevMode is quite different because of a particularity that the Su
 <script src="showcase/jqplot/plugins/jqplot.enhancedLegendRenderer.min.js"></script>
 <script src="showcase/fr/vekia/js/extendedThemes.js"></script>
 <script src="showcase/fr/vekia/js/exportImg.js"></script>
-`
+```
 
 Note that is important to remove this in production mode and use the production integration.
