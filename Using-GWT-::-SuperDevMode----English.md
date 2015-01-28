@@ -1,8 +1,15 @@
 Using the SuperDevMode is quite different because of a particularity that the SuperDevMode Can't support the `<script>` tag in the *gwt.xml files, you must import the specific module add these lines into the HTML host file:
 
 ## In you gwt.xml Module file
+
+On lower version of 1.3.0:
 ```xml
 <inherits name='fr.vekia.VkGraph.VkGraphNoScript' />
+```
+
+On version 1.3.0 and higher:
+```xml
+<inherits name='fr.vekia.vkgraph.VkGraphNoScript' />
 ```
 
 ## In you HTML file
